@@ -1,0 +1,58 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #c2d1f0, #e0c3fc);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+.content {
+  max-width: 600px;
+  padding: 20px;
+  background-color: rgba(255,255,255,0.9);
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #a18cd1;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #6a82fb;
+}
+#letter.hidden {
+  display: none;
+}
+#letter {
+  margin-top: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.flower {
+  position: fixed;
+  width: 30px;
+  height: 30px;
+  background: url('https://static.vecteezy.com/system/resources/previews/019/816/642/non_2x/flower-flat-color-outline-icon-free-png.png') no-repeat center/contain;
+  top: -40px;
+  z-index: 999;
+  animation: fall 6s linear infinite;
+}
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
